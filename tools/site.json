@@ -1,4 +1,5 @@
 {
+  "ref_prefix": "^\\s*([A-Z]\\d+(?:-\\d+)?)\\s+",
  "school": "국립한밭대학교",
  "school_en": "Hanbat National University",
  "name": "국립한밭대학교 덕명캠퍼스",
