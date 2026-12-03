@@ -247,7 +247,7 @@ window.SCHOOL.landmarks = [
 ];
 
 /* 교내 셔틀(공용 school-routes.js): loop는 campus-traffic.js 의 고리 이름, stops는 [id, 한국어, English, 건물 이름, 건물이 없을 때 [x, z], 길에서 물러설 거리] */
-window.SCHOOL.shuttle = Object.assign({ loop: "east", stops: [
+window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus loop shuttle"], loop: "east", stops: [
     ["gate", "정문", "Main Gate", null, [-300, -70], 3.5],
     ["hq", "대학본부", "Main Administration Building", "대학본부", null, 3.5],
     ["eng", "산업정보관", "Industrial Information Hall", "산업정보관", null, 3.5],
