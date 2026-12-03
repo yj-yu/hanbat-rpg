@@ -1,0 +1,158 @@
+{
+ "school": "국립한밭대학교",
+ "school_en": "Hanbat National University",
+ "name": "국립한밭대학교 덕명캠퍼스",
+ "name_en": "Hanbat National University, Deokmyeong campus",
+ "origin": [
+  127.302,
+  36.3503
+ ],
+ "bbox": [
+  127.2925,
+  36.3415,
+  127.3115,
+  36.359
+ ],
+ "tiles": [
+  3,
+  3
+ ],
+ "campus_relation": null,
+ "campus_way": 74273291,
+ "kinds": [
+  [
+   "food",
+   "식당|카페|cafeteria|restaurant|cafe"
+  ],
+  [
+   "dorm",
+   "생활관|기숙사|독수리동|소나무동|목련화동|인화동|성실동|창조동|미래동|인재동|dormitory"
+  ],
+  [
+   "library",
+   "도서관|library"
+  ],
+  [
+   "club",
+   "학생회관|체육관|동아리|아트홀|gym"
+  ],
+  [
+   "admin",
+   "본부|본관|행정|국제교류|admin"
+  ],
+  [
+   "lab",
+   "연구|실험|실습|센터|인큐베이터|파워플랜트|institute|lab"
+  ]
+ ],
+ "overrides": {
+  "대학본부": {
+   "en": "Main Administration Building"
+  },
+  "아트홀": {
+   "en": "Art Hall"
+  },
+  "전기전자관": {
+   "en": "Electrical and Electronic Engineering Hall"
+  },
+  "산업정보관": {
+   "en": "Industrial Information Hall"
+  },
+  "자동화관": {
+   "en": "Automation Hall"
+  },
+  "화학환경관": {
+   "en": "Chemical and Environmental Engineering Hall"
+  },
+  "기계관": {
+   "en": "Mechanical Engineering Hall"
+  },
+  "소재관 및 공동실험실습관": {
+   "en": "Materials Hall and Shared Lab"
+  },
+  "공동실습관(2)": {
+   "en": "Shared Practice Hall 2"
+  },
+  "공동실습관(1)": {
+   "en": "Shared Practice Hall 1"
+  },
+  "파워플랜트": {
+   "en": "Power Plant"
+  },
+  "창의혁신관": {
+   "en": "Creative Innovation Hall"
+  },
+  "동아리관": {
+   "en": "Club Hall"
+  },
+  "그린에너지관": {
+   "en": "Green Energy Hall"
+  },
+  "도서관": {
+   "en": "Library"
+  },
+  "디지털도서관": {
+   "en": "Digital Library"
+  },
+  "학생회관": {
+   "en": "Student Center"
+  },
+  "경상학관": {
+   "en": "Business and Economics Hall"
+  },
+  "인문사회관": {
+   "en": "Humanities and Social Sciences Hall"
+  },
+  "산학연협동관": {
+   "en": "Industry-Academia Cooperation Hall"
+  },
+  "건설공학관": {
+   "en": "Civil Engineering Hall"
+  },
+  "체육관": {
+   "en": "Gymnasium"
+  },
+  "디자인관": {
+   "en": "Design Hall"
+  },
+  "한밭인큐베이터타운": {
+   "en": "Hanbat Incubator Town"
+  },
+  "학군단": {
+   "en": "ROTC Building"
+  },
+  "국제교류관": {
+   "en": "International Exchange Hall"
+  },
+  "학생생활관 식당": {
+   "en": "Dormitory Cafeteria"
+  },
+  "독수리동": {
+   "en": "Doksuri (Eagle) Hall"
+  },
+  "소나무동": {
+   "en": "Sonamu (Pine) Hall"
+  },
+  "목련화동": {
+   "en": "Mongnyeonhwa (Magnolia) Hall"
+  },
+  "인화동": {
+   "en": "Inhwa Hall"
+  },
+  "성실동": {
+   "en": "Seongsil Hall"
+  },
+  "창조동": {
+   "en": "Changjo Hall"
+  },
+  "미래동": {
+   "en": "Mirae Hall"
+  },
+  "인재동": {
+   "en": "Injae Hall"
+  },
+  "한밭대학교 우편취급국": {
+   "en": "Campus Post Office"
+  }
+ }
+}

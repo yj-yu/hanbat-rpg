@@ -1,0 +1,227 @@
+/* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
+   campus.json 은 덕명캠퍼스 OSM 지도(tools/site.json). start 는 서쪽 정문 안쪽, 동쪽(캠퍼스 안)을 본다. */
+window.SCHOOL = {
+ "id": "hanbat",
+ "short": [
+  "한밭대",
+  "Hanbat"
+ ],
+ "full": [
+  "국립한밭대학교",
+  "Hanbat National University"
+ ],
+ "campus": [
+  "덕명캠퍼스",
+  "Deokmyeong campus"
+ ],
+ "start": [
+  -300,
+  -70
+ ],
+ "yaw": 1.571,
+ "titles": [
+  [
+   1,
+   "새내기",
+   "Freshman"
+  ],
+  [
+   3,
+   "덕명동 산책러",
+   "Deokmyeong-dong Stroller"
+  ],
+  [
+   5,
+   "N동 S동 지도 장인",
+   "N and S Block Cartographer"
+  ],
+  [
+   8,
+   "분수광장 벤치 단골",
+   "Fountain Plaza Regular"
+  ],
+  [
+   12,
+   "도서관 단골",
+   "Library Regular"
+  ],
+  [
+   16,
+   "실습관 야행성",
+   "Practice Hall Night Owl"
+  ],
+  [
+   20,
+   "캡스톤 생존자",
+   "Capstone Survivor"
+  ],
+  [
+   25,
+   "산학협력 해결사",
+   "Industry Partnership Fixer"
+  ],
+  [
+   30,
+   "한밭대 전설",
+   "Hanbat Legend"
+  ]
+ ],
+ "quests": [
+  {
+   "id": "lib",
+   "t": [
+    "도서관과 디지털도서관 들르기",
+    "Visit the Library and the Digital Library"
+   ],
+   "kind": "library",
+   "goal": 2,
+   "xp": 60
+  },
+  {
+   "id": "hq",
+   "t": [
+    "대학본부와 아트홀 찾기",
+    "Find the Main Administration Building and the Art Hall"
+   ],
+   "rx": "대학본부|아트홀",
+   "goal": 2,
+   "xp": 60
+  },
+  {
+   "id": "nline",
+   "t": [
+    "N동 공학관 다섯 곳 둘러보기",
+    "Tour five engineering halls in the N block"
+   ],
+   "rx": "산업정보관|전기전자관|자동화관|화학환경관|기계관|소재관|공동실습관\\(2\\)",
+   "goal": 5,
+   "xp": 120
+  },
+  {
+   "id": "sline",
+   "t": [
+    "S동 인문, 경상, 건설, 디자인 네 곳",
+    "Four S block halls: humanities, business, civil, design"
+   ],
+   "rx": "인문사회관|경상학관|산학연협동관|건설공학관|디자인관",
+   "goal": 4,
+   "xp": 100
+  },
+  {
+   "id": "startup",
+   "t": [
+    "창업과 산학협력 건물 세 곳",
+    "Three startup and industry partnership buildings"
+   ],
+   "rx": "창의혁신관|한밭인큐베이터타운|산학연협동관|그린에너지관|파워플랜트",
+   "goal": 3,
+   "xp": 100
+  },
+  {
+   "id": "club",
+   "t": [
+    "학생회관, 체육관, 동아리관 들르기",
+    "Drop by the Student Center, Gym and Club Hall"
+   ],
+   "kind": "club",
+   "goal": 3,
+   "xp": 70
+  },
+  {
+   "id": "food",
+   "t": [
+    "학생생활관 식당에서 밥 먹기",
+    "Eat at the dormitory cafeteria"
+   ],
+   "kind": "food",
+   "goal": 1,
+   "xp": 40
+  },
+  {
+   "id": "dorm",
+   "t": [
+    "학생생활관 네 동 둘러보기",
+    "Tour four dormitory halls"
+   ],
+   "kind": "dorm",
+   "goal": 4,
+   "xp": 90
+  }
+ ],
+ "testBuilding": "대학본부"
+};
+document.documentElement.style.setProperty("--c1", "#004ea2");
+document.documentElement.style.setProperty("--c2", "#00a650");
+/* school-mascot: 학교 색과 상징물(mascot.js, loading.js가 읽는다). 출처는 mascot.source */
+Object.assign(window.SCHOOL, {
+ "colors": {
+  "main": "#0b4f9c",
+  "accent": "#ffb703"
+ },
+ "mascot": {
+  "kind": "blob",
+  "count": 8,
+  "name": [
+   "한밭프렌즈",
+   "Hanbat Friends"
+  ],
+  "about": [
+   "한밭대 한밭프렌즈 하니, 바티, 나니, 유티는 학교의 네모난 상징에서 태어난 블록 친구들이에요.",
+   "Hanbat Friends HANI, BATI, NANI and UTI are block buddies born from Hanbat's square emblem."
+  ],
+  "source": "https://www.hanbat.ac.kr/kor/sub01_010304.do",
+  "cast": [
+   {
+    "kind": "blob",
+    "shape": "box",
+    "hat": "none",
+    "body": "#2f6fd0",
+    "name": [
+     "하니",
+     "HANI"
+    ]
+   },
+   {
+    "kind": "blob",
+    "shape": "box",
+    "hat": "none",
+    "body": "#f2a541",
+    "name": [
+     "바티",
+     "BATI"
+    ]
+   },
+   {
+    "kind": "blob",
+    "shape": "box",
+    "hat": "spark",
+    "body": "#9aa7b8",
+    "accent": "#5bc0eb",
+    "name": [
+     "나니",
+     "NANI"
+    ]
+   },
+   {
+    "kind": "blob",
+    "shape": "box",
+    "hat": "sprout",
+    "body": "#5cbf73",
+    "name": [
+     "유티",
+     "UTI"
+    ]
+   }
+  ],
+  "emoji": "🟦"
+ }
+});
+
+/* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
+window.SCHOOL.landmarks = [
+ {"id": "gate", "kind": "gate", "style": "arch", "at": [-311.9, -74], "name": ["한밭대학교 정문", "Hanbat Main Gate"], "plate": ["국립한밭대학교", "HANBAT NATIONAL UNIVERSITY"], "about": ["한밭대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "Hanbat Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "gaon", "kind": "fountain", "at": [-63.1, -207.6], "name": ["가온분수광장", "Gaon Fountain Plaza"], "about": ["캠퍼스 가운데 가온분수광장. 축제 때 무대가 서요.", "Gaon Fountain Plaza in the middle of campus, where the festival stage goes up."], "r": 6},
+ {"id": "cairn1", "kind": "cairn", "at": [705.1, 759], "name": ["당산마을 할머니탑", "Dangsan Village Grandmother Tower"], "about": ["옛 당산마을이 마을을 지켜 달라며 쌓은 돌탑이에요.", "A stone tower the old Dangsan village built to watch over the village."]},
+ {"id": "cairn2", "kind": "cairn", "at": [655.2, 744.9], "name": ["당산마을 할아버지탑", "Dangsan Village Grandfather Tower"], "about": ["할머니탑과 짝을 이루는 할아버지 돌탑.", "The grandfather tower, partner to the grandmother tower."], "h": 3.4},
+ {"id": "mascot", "kind": "animal", "at": [-260, -40]}
+];
