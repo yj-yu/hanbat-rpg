@@ -9,3 +9,6 @@
 | 지산학연 협력 | 대학저널 입시 특집 「지산학연일체 혁신 플랫폼 대학」 https://dhnews.co.kr/news/view/1065593733082015 |
 | 건물 이름과 번호(N, S, D), 길, 정류장, 가온분수광장, 종합운동장 | OpenStreetMap (© OpenStreetMap contributors, ODbL), 캠퍼스 경계 way 74273291 |
 | 건물 영어 이름 | 학교 공식 영문 표기를 찾지 못한 것은 뜻을 옮긴 임시 표기(tools/site.json overrides) |
+| 1935 대전 삼성동 이전, 1994 유성캠퍼스 착공, 1998 본부 이전, 2002 완공, 2012 일반대학과 일반대학원, 2013 학석사 통합 과정 국내 처음, 2024 세종 공동캠퍼스와 자율전공 단과대학 | 학교 영문 소개 https://hanbat.ac.kr/eng/sub01_04.do |
+| 교조 독수리, 교화 백목련, 교목 소나무, 상징 마크 15도 | 한국어 위키백과 「국립한밭대학교」 https://ko.wikipedia.org/wiki/국립한밭대학교 |
+| 교훈 성실, 인화, 창조 | 한국민족문화대백과 「한밭대학교」 https://encykorea.aks.ac.kr/Article/E0014721 |
