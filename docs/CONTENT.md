@@ -20,3 +20,4 @@
 | 1993년 대전산업대학교, 2001년 한밭대학교, 2023년 '국립' 교명 | 한국민족문화대백과사전 「국립한밭대학교」 https://encykorea.aks.ac.kr/Article/E0014721 |
 | 2009년 대덕캠퍼스 완공, 2018년 드론융합기술센터, 스마트팩토리, 빅데이터센터 개소 | 한국어 위키백과 「국립한밭대학교」 https://ko.wikipedia.org/wiki/국립한밭대학교 |
 | 한밭은 '큰 밭'을 뜻하는 대전의 옛 우리말 이름 | 대전광역시 지명 유래 https://daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=1717 |
+| 2025년 대동제 한밭한밤(5월 21~23일), 게임 속 이달의 행사 | https://hanbat.ac.kr/prog/bbsArticle/BBSMSTR_000000000052/view.do?nttId=B000000156034Hu1cL5l&mno=sub07_0401 |
