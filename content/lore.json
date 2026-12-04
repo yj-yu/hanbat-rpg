@@ -14,7 +14,10 @@
   {"t": "시험 기간엔 도서관 자리가 동나요. 아침 일찍 오는 사람이 이겨요.", "en": "Library seats run out during exams. The early arrivals win."},
   {"t": "교훈이 성실, 인화, 창조래요. 성실은 출석으로 채우는 중이에요.", "en": "The motto is Sincerity, Harmony, Creativity. I'm covering sincerity with attendance."},
   {"t": "정문 밖 동서대로 건너면 밥집이 꽤 있어요. 점심 메뉴 고르다 쉬는 시간 끝나요.", "en": "Across Dongseo-daero from the main gate there are plenty of places to eat. Picking lunch eats up the whole break."},
-  {"t": "이 학교 시작이 1927년 홍성이었대요. 대전까지 긴 여행을 한 셈이죠.", "en": "This school started in Hongseong in 1927. It took the long way to Daejeon."}
+  {"t": "이 학교 시작이 1927년 홍성이었대요. 대전까지 긴 여행을 한 셈이죠.", "en": "This school started in Hongseong in 1927. It took the long way to Daejeon."},
+  {"t": "수업 끝나고 수통골 입구까지 걸으면 금방이에요. 계룡산 국립공원이 바로 옆이라니 신기하죠.", "en": "After class, the Sutonggol trailhead is a short walk. Hard to believe Gyeryongsan National Park is right next door."},
+  {"t": "유성온천 족욕장에서 발 담그면 시험 스트레스가 좀 녹아요.", "en": "Soak your feet at the Yuseong hot spring foot bath and some exam stress melts away."},
+  {"t": "대전 오면 성심당 빵 한 봉지는 들고 가야죠. 줄은 각오하고요.", "en": "In Daejeon you leave with a bag of Sungsimdang bread. Just be ready for the line."}
  ],
  "near": [
   {"rx": "도서관", "t": "도서관은 남쪽 S 구역이에요. 공부는 여기서, 졸음도 여기서요.", "en": "The library is on the southern S side. Studying happens here, and so does dozing off."},
@@ -23,7 +26,18 @@
   {"rx": "성실동|인화동|창조동", "t": "성실동, 인화동, 창조동. 교훈을 기숙사에 그대로 붙였어요.", "en": "Sincerity, Harmony, Creativity. They put the motto right on the dorms."},
   {"rx": "학생회관", "t": "학생회관 가면 동아리 홍보지가 벽을 꽉 채워요.", "en": "The Student Center walls are covered with club posters."},
   {"rx": "체육관", "t": "체육관에서 공 튀는 소리 들리면 수업 끝난 거예요.", "en": "When you hear balls bouncing in the gym, classes are over."},
-  {"rx": "아트홀", "t": "아트홀에서 공연 있는 날은 저녁 캠퍼스가 조금 들떠요.", "en": "On show nights at the Art Hall, the evening campus gets a little giddy."}
+  {"rx": "아트홀", "t": "아트홀에서 공연 있는 날은 저녁 캠퍼스가 조금 들떠요.", "en": "On show nights at the Art Hall, the evening campus gets a little giddy."},
+  {"rx": "국제교류관", "t": "국제교류관 역사비전실에 가면 홍성 시절 사진부터 볼 수 있대요.", "en": "They say the history room in the International Exchange Hall has photos going back to the Hongseong days."},
+  {"rx": "디지털도서관", "t": "디지털도서관 자리에 앉으면 노트북 충전부터 하고 봐요.", "en": "First thing at a Digital Library seat: plug in the laptop."},
+  {"rx": "인문사회관|경상학관", "t": "S 구역 강의실은 발표 수업이 많아서 복도에서 대본 외우는 사람이 꼭 있어요.", "en": "The S-zone classrooms have lots of presentation courses, so someone is always muttering a script in the hall."},
+  {"rx": "^기계관$|자동화관", "t": "기계관 실습실 앞을 지나면 금속 깎는 냄새가 나요. 공대 왔구나 싶죠.", "en": "Pass the machine shop in the Mechanical Engineering Hall and you smell cut metal. Very engineering school."},
+  {"rx": "전기전자관", "t": "전기전자관 실험 끝나고 나오면 회로가 꿈에도 나와요.", "en": "After a lab in the Electrical and Electronic Hall, circuits show up in my dreams."},
+  {"rx": "건설공학관", "t": "건설공학관 사람들은 다른 건물 들어가도 기둥부터 올려다봐요.", "en": "Civil engineering folks look up at the columns first, whatever building they walk into."},
+  {"rx": "디자인관", "t": "디자인관 앞엔 마감 전날 밤 모형 들고 뛰는 사람이 있어요. 부서지지 않게 조심조심요.", "en": "The night before a deadline, someone always hurries out of the Design Hall carrying a model. Very carefully."},
+  {"rx": "학생생활관 식당", "t": "생활관 식당 저녁 먹고 수통골 쪽으로 한 바퀴 돌면 하루가 정리돼요.", "en": "Dinner at the dorm cafeteria, then a loop toward Sutonggol, and the day sorts itself out."},
+  {"rx": "종합운동장", "t": "종합운동장은 저녁에 걷는 사람이 많아요. 동네 분들도 같이 돌아요.", "en": "Lots of people walk laps at the sports field in the evening, neighbors included."},
+  {"rx": "가온분수광장", "t": "가온분수광장은 약속 장소로 딱이에요. 다들 여기서 만나자고 해요.", "en": "Gaon Fountain Plaza is the default meeting spot. Everyone says let's meet there."},
+  {"rx": "화학환경관", "t": "화학환경관 실험복 입은 사람들이 점심엔 그대로 매점으로 와요.", "en": "People in lab coats from the Chemistry and Environment Hall head straight to the store at lunch."}
  ],
  "seasons": [
   {"id": "start", "months": [3], "icon": "🌱", "t": "새 학기 시작", "en": "New semester begins", "hint": "학생회관 게시판에서 동아리 모집 공고 보기", "hintEn": "Check the club recruiting posters at the Student Union", "rx": "학생회관", "xp": 50, "say": "3월이라 길 묻는 신입생이 많아요. 저도 작년엔 그랬어요.", "sayEn": "It's March, so lots of freshmen ask for directions. I was one of them last year."},
