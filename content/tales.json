@@ -1,0 +1,385 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "century",
+   "icon": "💯",
+   "n": "홍성에서 덕명동까지 100년",
+   "intro": "이 학교는 1927년 충남 홍성에서 시작해 1935년 대전 삼성동으로, 다시 2000년 무렵 유성 덕명동으로 옮겨 왔다. 2027년이면 100번째 생일이다. 긴 이사의 마지막 장을 걸어 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {
+      "spot": "gate"
+     },
+     "n": "정문",
+     "t": "정문 앞 버스 정류장 이름은 그냥 '한밭대학교'다. 홍성에서 출발한 학교가 70년 넘게 달려 내린 정류장이라고 생각하면 이름이 꽤 묵직하다.",
+     "en": {
+      "n": "Main Gate",
+      "t": "The bus stop outside is simply called 'Hanbat National University'. Think of it as the stop where a school that set out from Hongseong finally got off, more than 70 years later."
+     }
+    },
+    {
+     "at": {
+      "near": "^대학본부$"
+     },
+     "n": "대학본부",
+     "t": "유성캠퍼스는 1994년 첫 삽을 떴고, 1998년 본부가 가장 먼저 옮겨 왔다. 학생보다 서류가 먼저 이사 온 셈이다.",
+     "en": {
+      "n": "University Headquarters",
+      "t": "The Yuseong campus broke ground in 1994, and in 1998 the headquarters moved in first. The paperwork arrived before the students did."
+     }
+    },
+    {
+     "at": {
+      "near": "^도서관$"
+     },
+     "n": "도서관",
+     "t": "2002년 이전을 마친 캠퍼스는 건물 번호 앞 글자로 자리를 안다. 북쪽 공학관은 N, 도서관이 있는 남쪽은 S다. 길을 잃으면 글자부터 보자.",
+     "en": {
+      "n": "Library",
+      "t": "The campus that finished moving in 2002 tells you where you are by building letters. Engineering halls to the north are N, the south side with the library is S. Lost? Read the letter first."
+     }
+    },
+    {
+     "at": {
+      "near": "^산학연협동관$"
+     },
+     "n": "산학연협동관",
+     "t": "연구단지 동네 유성에 자리 잡은 학교답게 지역, 산업, 학교, 연구기관이 함께 가는 '지산학연'을 내세운다. 이름부터 여럿이 손잡은 건물이다.",
+     "en": {
+      "n": "Industry Academia Research Building",
+      "t": "Settled in Yuseong, home of the research complex, the school champions working together with the region, industry and research institutes. Even this building's name is a handshake."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "이 학교가 처음 문을 연 곳은 어디일까요?",
+    "o": [
+     "충남 홍성",
+     "대전 유성",
+     "세종"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Where did this school first open?",
+     "o": [
+      "Hongseong, South Chungcheong",
+      "Yuseong, Daejeon",
+      "Sejong"
+     ]
+    }
+   },
+   "en": {
+    "n": "A Century from Hongseong to Deokmyeong",
+    "intro": "The school began in Hongseong in 1927, moved to Samseong-dong in Daejeon in 1935, then to Deokmyeong-dong in Yuseong around 2000. 2027 is its 100th birthday. Walk the last chapter of that long move."
+   }
+  },
+  {
+   "id": "eagle",
+   "icon": "🦅",
+   "n": "독수리동에서 목련화동까지",
+   "intro": "학교 새는 독수리, 나무는 소나무, 꽃은 백목련이다. 학생생활관은 그 이름을 그대로 받았고, 교훈 성실, 인화, 창조도 기숙사 이름이 되었다. 이름표만 읽어도 학교 소개가 끝나는 길.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "near": "^독수리동$"
+     },
+     "n": "독수리동",
+     "t": "학교 새 독수리의 이름을 받은 동. 아침마다 날개를 겨우 펴고 1교시로 날아가는 사람들이 여기서 나온다.",
+     "en": {
+      "n": "Doksuri Hall",
+      "t": "Named for the school bird, the eagle. Every morning, people barely spreading their wings fly out of here toward first period."
+     }
+    },
+    {
+     "at": {
+      "near": "^소나무동$"
+     },
+     "n": "소나무동",
+     "t": "학교 나무 소나무에서 온 이름. 사계절 푸른 나무처럼 시험 기간에도 불이 꺼지지 않는다는 농담이 따라다닌다.",
+     "en": {
+      "n": "Sonamu Hall",
+      "t": "Named for the school tree, the pine. Like an evergreen, they joke, its lights stay on all through exam season."
+     }
+    },
+    {
+     "at": {
+      "near": "^목련화동$"
+     },
+     "n": "목련화동",
+     "t": "학교 꽃 백목련의 이름. 4월에 목련이 피면 다들 휴대폰부터 꺼낸다.",
+     "en": {
+      "n": "Mongnyeonhwa Hall",
+      "t": "Named for the school flower, the white magnolia. When magnolias bloom in April, everyone reaches for their phone first."
+     }
+    },
+    {
+     "at": {
+      "near": "^성실동$|^인화동$|^창조동$"
+     },
+     "n": "성실동, 인화동, 창조동",
+     "t": "교훈 세 낱말을 그대로 붙인 세 동. 성실은 출석으로, 인화는 룸메이트와, 창조는 야식 메뉴로 채운다는 말이 있다.",
+     "en": {
+      "n": "Seongsil, Inhwa and Changjo Halls",
+      "t": "Three halls named straight from the motto: sincerity, harmony, creativity. Rumor says sincerity is earned by attendance, harmony with your roommate, creativity with late night snacks."
+     }
+    },
+    {
+     "at": {
+      "near": "^학생생활관 식당$"
+     },
+     "n": "학생생활관 식당",
+     "t": "독수리도 소나무도 목련도 결국 여기로 모인다. 생활관 사람들의 하루는 식판에서 시작해 식판에서 끝난다.",
+     "en": {
+      "n": "Dormitory Cafeteria",
+      "t": "Eagle, pine and magnolia residents all end up here. A dorm day starts and ends at a cafeteria tray."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "한밭대 학교 꽃은 무엇일까요?",
+    "o": [
+     "벚꽃",
+     "백목련",
+     "무궁화"
+    ],
+    "a": 1,
+    "en": {
+     "q": "What is Hanbat's school flower?",
+     "o": [
+      "Cherry blossom",
+      "White magnolia",
+      "Rose of Sharon"
+     ]
+    }
+   },
+   "en": {
+    "n": "From Eagle Hall to Magnolia Hall",
+    "intro": "The school bird is the eagle, the tree the pine, the flower the white magnolia. The dorms took those names, and the motto words sincerity, harmony and creativity became hall names too. Just reading the signs is a school tour."
+   }
+  },
+  {
+   "id": "hansuje",
+   "icon": "🎶",
+   "n": "한밭한밤에서 한수제까지",
+   "intro": "봄 대동제 이름은 한밭한밤, 가을엔 산자락 수통골에서 수통골 문화축제, 줄여서 한수제가 열린다. 캠퍼스 안에서 축제의 계절을 따라가 보자.",
+   "xp": 75,
+   "steps": [
+    {
+     "at": {
+      "spot": "park"
+     },
+     "n": "학생회관 앞마당",
+     "t": "점심시간 약속 장소는 다 여기다. 5월 한밭한밤이 다가오면 이 마당에 부스 천막이 줄을 선다.",
+     "en": {
+      "n": "Student Center Yard",
+      "t": "Every lunchtime meetup happens here. As Hanbat Hanbam nears in May, booth tents line up across this yard."
+     }
+    },
+    {
+     "at": {
+      "near": "^동아리관$"
+     },
+     "n": "동아리관",
+     "t": "축제 주간엔 밤마다 어디선가 밴드 소리가 난다. 그 소리를 따라가면 대개 이 건물이다.",
+     "en": {
+      "n": "Club Building",
+      "t": "During festival week a band is playing somewhere every night. Follow the sound and it usually leads here."
+     }
+    },
+    {
+     "at": {
+      "area": "^가온분수광장$",
+      "spot": "pond"
+     },
+     "n": "가온분수광장",
+     "t": "공학관들 사이 분수 광장. 축제 밤엔 물소리 너머로 노랫소리가 넘어온다.",
+     "en": {
+      "n": "Gaon Fountain Plaza",
+      "t": "A fountain plaza between the engineering halls. On festival nights, songs drift over the sound of the water."
+     }
+    },
+    {
+     "at": {
+      "area": "^종합운동장$",
+      "spot": "field"
+     },
+     "n": "종합운동장",
+     "t": "북쪽 끝 운동장에서 고개를 들면 수통골 산자락이 보인다. 10월 한수제는 저 산 아래 계룡산 국립공원 야외공연장에서 숲속 콘서트를 연다.",
+     "en": {
+      "n": "Main Sports Field",
+      "t": "Look up from the north field and you can see the Sutonggol ridge. In October, the Hansuje festival holds forest concerts at an outdoor stage below it, inside Gyeryongsan National Park."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "수통골 문화축제를 줄여서 뭐라고 부를까요?",
+    "o": [
+     "한수제",
+     "한밭제",
+     "수통제"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What is the Sutonggol Culture Festival called for short?",
+     "o": [
+      "Hansuje",
+      "Hanbatje",
+      "Sutongje"
+     ]
+    }
+   },
+   "en": {
+    "n": "From Hanbat Hanbam to Hansuje",
+    "intro": "The spring festival is called Hanbat Hanbam, and in autumn the Sutonggol Culture Festival, Hansuje for short, happens up the mountain at Sutonggol. Follow festival season around campus."
+   }
+  }
+ ],
+ "finds": [
+  {
+   "id": "feather",
+   "icon": "🪶",
+   "n": "독수리 깃털",
+   "d": "학교 새 독수리가 떨어뜨린 깃털. 독수리동 근처에서 자주 보인다.",
+   "at": {
+    "near": "^독수리동$"
+   },
+   "en": {
+    "n": "Eagle feather",
+    "d": "A feather from the school bird. Often spotted near Eagle Hall."
+   }
+  },
+  {
+   "id": "magnolia",
+   "icon": "🤍",
+   "n": "백목련 꽃잎",
+   "d": "학교 꽃 백목련 꽃잎 한 장. 4월의 냄새가 난다.",
+   "at": {
+    "near": "^목련화동$"
+   },
+   "en": {
+    "n": "Magnolia petal",
+    "d": "A petal of the school flower, smelling like April."
+   }
+  },
+  {
+   "id": "pinecone",
+   "icon": "🌲",
+   "n": "소나무 솔방울",
+   "d": "학교 나무 소나무에서 떨어진 솔방울. 단단하고 동그랗다.",
+   "at": {
+    "near": "^소나무동$"
+   },
+   "en": {
+    "n": "Pine cone",
+    "d": "Fallen from the school tree. Solid and round."
+   }
+  },
+  {
+   "id": "tilt",
+   "icon": "🔷",
+   "n": "15도 기운 네모",
+   "d": "학교 마크의 네모는 '한밭'을 뜻하고 15도 기울어져 있다. 앞으로 나아가는 힘이라고 한다.",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "en": {
+    "n": "Square tilted 15 degrees",
+    "d": "The square in the emblem means Hanbat and leans 15 degrees, the force of moving forward."
+   }
+  },
+  {
+   "id": "sign",
+   "icon": "🧭",
+   "n": "N, S 표지판",
+   "d": "건물 번호 글자판. N이면 북쪽, S면 남쪽. 이것만 있으면 길을 잃지 않는다.",
+   "at": {
+    "area": "^가온분수광장$"
+   },
+   "en": {
+    "n": "N and S sign",
+    "d": "A building letter sign. N is north, S is south. With this you never get lost."
+   }
+  },
+  {
+   "id": "field",
+   "icon": "🌾",
+   "n": "큰 밭 흙 한 줌",
+   "d": "한밭은 '큰 밭'이라는 대전의 옛 이름. 그 이름을 떠올리게 하는 흙 한 줌.",
+   "at": {
+    "area": "^종합운동장$"
+   },
+   "en": {
+    "n": "Handful of big field soil",
+    "d": "Hanbat is an old name for Daejeon meaning big field. A handful of soil to remember it by."
+   }
+  },
+  {
+   "id": "candle",
+   "icon": "🕯️",
+   "n": "100주년 촛불",
+   "d": "1927년에 시작한 학교, 2027년에 100번째 초를 켠다.",
+   "at": {
+    "near": "^도서관$"
+   },
+   "en": {
+    "n": "Centennial candle",
+    "d": "Started in 1927, the school lights its 100th candle in 2027."
+   }
+  },
+  {
+   "id": "ticket",
+   "icon": "🎫",
+   "n": "숲속 콘서트 표",
+   "d": "한수제 수통골 숲속 콘서트 입장표. 토요일 오후 1시 30분이라고 적혀 있다.",
+   "at": {
+    "near": "^동아리관$"
+   },
+   "en": {
+    "n": "Forest concert ticket",
+    "d": "A ticket to a Hansuje forest concert at Sutonggol. It says Saturday, 1:30 pm."
+   }
+  },
+  {
+   "id": "star",
+   "icon": "⭐",
+   "n": "별밭축제 별 스티커",
+   "d": "한수제 때 어린이들을 위해 여는 별밭축제에서 나눠 준 별 스티커.",
+   "at": {
+    "spot": "park"
+   },
+   "en": {
+    "n": "Star festival sticker",
+    "d": "A star sticker from the Byeolbat festival held for local kids during Hansuje."
+   }
+  },
+  {
+   "id": "tray",
+   "icon": "🍱",
+   "n": "생활관 식권",
+   "d": "학생생활관 식당 식권 한 장. 오늘 메뉴가 기대된다.",
+   "at": {
+    "near": "^학생생활관 식당$"
+   },
+   "en": {
+    "n": "Dorm meal ticket",
+    "d": "A meal ticket for the dorm cafeteria. Looking forward to today's menu."
+   }
+  },
+  {
+   "id": "busstop",
+   "icon": "🚌",
+   "n": "'한밭대학교' 정류장 표",
+   "d": "정문 앞 정류장 이름표. 버스에서 졸아도 이 이름은 귀에 꽂힌다.",
+   "at": {
+    "spot": "gate"
+   },
+   "en": {
+    "n": "'Hanbat University' stop sign",
+    "d": "The bus stop sign by the main gate. Doze off on the bus and this name still wakes you."
+   }
+  }
+ ]
+}

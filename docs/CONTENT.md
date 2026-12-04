@@ -21,3 +21,11 @@
 | 2009년 대덕캠퍼스 완공, 2018년 드론융합기술센터, 스마트팩토리, 빅데이터센터 개소 | 한국어 위키백과 「국립한밭대학교」 https://ko.wikipedia.org/wiki/국립한밭대학교 |
 | 한밭은 '큰 밭'을 뜻하는 대전의 옛 우리말 이름 | 대전광역시 지명 유래 https://daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=1717 |
 | 2025년 대동제 한밭한밤(5월 21~23일), 게임 속 이달의 행사 | https://hanbat.ac.kr/prog/bbsArticle/BBSMSTR_000000000052/view.do?nttId=B000000156034Hu1cL5l&mno=sub07_0401 |
+
+## 이야기 길(tales.json)
+이야기 길과 명물 찾기(campus-tales.js)는 위 facts.json 출처(1927 홍성, 1935 삼성동, 1994 착공, 1998 본부 이전, 2002 완공, N과 S 건물 번호, 지산학연, 독수리, 소나무, 백목련, 교훈, 15도 마크, 한밭 뜻, 대동제 한밭한밤, 2027 100주년)를 다시 엮고 아래 자료를 더했다. 문장은 새로 썼다.
+
+| 내용 | 출처 |
+| --- | --- |
+| 수통골 문화축제(한수제) 2026년 제8회, 10월 토요일 숲속 콘서트, 계룡산 국립공원 수통골 야외공연장, 어린이 별밭축제, 포토에세이 공모전 | 대학저널 https://dhnews.co.kr/news/view/1065580583109865 |
+| 기숙사 동 이름(독수리동, 소나무동, 목련화동, 성실동, 인화동, 창조동) | OpenStreetMap (© OpenStreetMap contributors, ODbL) |
