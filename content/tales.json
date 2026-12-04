@@ -513,5 +513,13 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {"n": "밴드 동아리 블랙스톤", "d": "공연분과 밴드. 합주실 문이 열릴 때마다 베이스 소리가 복도까지 새어 나온다.", "en": {"n": "Blackstone band club", "d": "A band from the performance division. Every time the practice room door opens, the bass line leaks into the hallway."}},
+  {"n": "농구 동아리 피노키오", "d": "체육분과 농구 동아리. 수업이 끝나면 코트에서 3대3 한 판이 먼저다.", "en": {"n": "Pinocchio basketball club", "d": "The sports division's basketball club. After class, a quick game of three on three comes first."}},
+  {"n": "사진 동아리 찰나", "d": "이름처럼 한순간을 잡는다. 출사 날엔 셔터 소리가 박자처럼 이어진다.", "en": {"n": "Chalna photography club", "d": "True to its name, which means a split second, it chases single moments. On photo walks the shutters click like a beat."}},
+  null,
+  {"n": "드론 동아리 MasterDrone", "d": "직접 조립한 드론을 운동장 위로 띄운다. 프로펠러 하나는 늘 예비로 챙긴다.", "en": {"n": "MasterDrone drone club", "d": "Members fly drones they built themselves over the field. A spare propeller always comes along."}},
+  {"n": "요리 동아리 묘미", "d": "자취생도 따라 할 수 있는 한 끼를 같이 만든다. 오늘 천막에는 시식용 접시가 놓였다.", "en": {"n": "Myomi cooking club", "d": "They cook meals simple enough for anyone living alone. Today the tent has a tasting plate out."}}
  ]
 }
