@@ -258,5 +258,5 @@ window.SCHOOL.shuttle = Object.assign({ name: ["교내 순환 셔틀", "Campus l
   ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["칼국수", "Knife-cut noodle soup", "🍜", 1.15, 150], ["두부두루치기", "Spicy stir-fried tofu", "🌶️", 1.16, 130]];
-// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 외벽 재료를 적은 공개 자료는 찾지 못함. 덕명캠퍼스는 1990년대 말 새로 지은 캠퍼스라 벽돌과 콘크리트 위주로 두고 생활관 동 이름만 기숙사로 맞춤
-window.SCHOOL.facades = { mix: { brick: .5, ribbon: .3, stone: .1, glass: .1 }, names: [["^(독수리|소나무|목련화|창조|성실|인화|인재|미래)동$", "dorm"]] };
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 외벽 재료를 적은 공개 자료는 찾지 못함. 덕명캠퍼스는 1990년대 말 새로 지은 캠퍼스라 벽돌과 콘크리트 위주로 두고 생활관 동 이름만 기숙사로 맞춤 로드뷰(2026-12-04): 덕명캠퍼스 공학관들은 붉은 벽돌 5층이 언덕 따라 줄지어 있고, 현관만 유리.
+window.SCHOOL.facades = { mix: {brick:.65, glass:.15, ribbon:.12, stone:.08}, names: [["^(독수리|소나무|목련화|창조|성실|인화|인재|미래)동$", "dorm"]] };
