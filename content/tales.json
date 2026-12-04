@@ -381,5 +381,137 @@
     "d": "The bus stop sign by the main gate. Doze off on the bus and this name still wakes you."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "eagledorm",
+   "icon": "🦅",
+   "n": "독수리동 1교시 학생",
+   "role": "아침마다 1교시로 날아가는 생활관 2학년",
+   "at": {
+    "near": "^독수리동$"
+   },
+   "trail": "eagle",
+   "find": "feather",
+   "lines": [
+    "아침마다 날개를 겨우 펴고 1교시로 날아가는 중이야. 독수리동 사람이니까.",
+    "학교 새가 독수리, 나무가 소나무, 꽃이 백목련이라 생활관 이름이 다 그거야.",
+    "성실동, 인화동, 창조동도 있어. 교훈을 그대로 붙였거든.",
+    "깃털 하나 떨어져 있던데, 진짜 독수리 건지는 나도 몰라."
+   ],
+   "en": {
+    "n": "Eagle Hall first-period student",
+    "role": "A sophomore dorm resident flying to first period every morning",
+    "lines": [
+     "Every morning I barely spread my wings and fly to first period. I live in Eagle Hall, after all.",
+     "The school bird is the eagle, the tree is the pine, the flower is the white magnolia, so that's what the dorms are named.",
+     "There's also Sincerity, Harmony and Creativity Hall. They took the school motto as is.",
+     "I saw a feather lying around. No idea if it's really an eagle's."
+    ]
+   }
+  },
+  {
+   "id": "trayregular",
+   "icon": "🍱",
+   "n": "생활관 식당 단골",
+   "role": "하루 세 끼를 생활관 식당에서 먹는 새내기",
+   "at": {
+    "near": "^학생생활관 식당$"
+   },
+   "find": "tray",
+   "lines": [
+    "독수리동도 소나무동도 결국 다 여기로 모여요.",
+    "생활관 사람 하루는 식판에서 시작해서 식판에서 끝난대요. 저는 맞는 말 같아요.",
+    "식권 한 장 흘렸는데, 주우시면 오늘 메뉴 맛있게 드세요."
+   ],
+   "en": {
+    "n": "Dorm cafeteria regular",
+    "role": "A freshman who eats all three meals at the dorm cafeteria",
+    "lines": [
+     "Eagle Hall, Pine Hall, everyone ends up here in the end.",
+     "They say a dorm day starts and ends with a tray. I think that's true.",
+     "I dropped a meal ticket. If you pick it up, enjoy today's menu."
+    ]
+   }
+  },
+  {
+   "id": "bandmember",
+   "icon": "🎸",
+   "n": "동아리관 밴드 회원",
+   "role": "축제 주간마다 밤 연습을 하는 밴드 동아리 회원",
+   "at": {
+    "near": "^동아리관$"
+   },
+   "trail": "hansuje",
+   "find": "ticket",
+   "lines": [
+    "축제 주간엔 밤마다 밴드 소리 나죠? 그거 대개 우리예요.",
+    "봄엔 한밭한밤, 가을엔 수통골 문화축제가 있어요. 줄여서 한수제라고 불러요.",
+    "10월엔 계룡산 국립공원 야외공연장에서 숲속 콘서트도 해요.",
+    "그 콘서트 표를 하나 흘렸는데, 찾으면 놀러 와요."
+   ],
+   "en": {
+    "n": "Club building band member",
+    "role": "A band club member who rehearses at night during festival week",
+    "lines": [
+     "Hear band music every night of festival week? That's usually us.",
+     "Spring has Hanbat Hanbam, fall has the Sutonggol Culture Festival. We call it Hansuje for short.",
+     "In October there's a forest concert at the outdoor stage in Gyeryongsan National Park.",
+     "I dropped a ticket for it. If you find it, come hang out."
+    ]
+   }
+  },
+  {
+   "id": "centuryalum",
+   "icon": "🕯️",
+   "n": "100년을 기다리는 동문",
+   "role": "삼성동 캠퍼스를 기억하는 졸업생",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "trail": "century",
+   "find": "tilt",
+   "lines": [
+    "이 학교는 1927년 홍성에서 시작했지. 내년이면 100번째 생일이야.",
+    "1998년에 본부가 가장 먼저 이리 옮겨 왔어. 학생보다 서류가 먼저 이사 온 셈이지.",
+    "학교 마크 네모가 15도 기울었다는 거 알아? 앞으로 나아가는 힘이래.",
+    "정문에서 여기까지 학교 이사 이야기 한번 따라 걸어 봐."
+   ],
+   "en": {
+    "n": "Centennial-waiting alum",
+    "role": "A graduate who remembers the Samseong-dong campus",
+    "lines": [
+     "This school started in Hongseong in 1927. Next year is its 100th birthday.",
+     "In 1998 the headquarters moved here first. The paperwork beat the students to the new campus.",
+     "Did you know the square in the school logo tilts 15 degrees? It's meant to show forward momentum.",
+     "Follow the school's moving story from the main gate to here."
+    ]
+   }
+  },
+  {
+   "id": "fieldneighbor",
+   "icon": "🌄",
+   "n": "종합운동장 저녁 산책 주민",
+   "role": "해 질 녘 트랙을 도는 동네 주민",
+   "at": {
+    "area": "^종합운동장$",
+    "spot": "field"
+   },
+   "find": "field",
+   "lines": [
+    "이 동네 사는데, 저녁이면 이 운동장을 몇 바퀴 돌아요.",
+    "고개 들면 수통골 산자락이 보여요. 공기부터 다르죠.",
+    "한밭이 큰 밭이라는 대전 옛 이름인 거 알아요? 이렇게 너른 운동장에 서면 그 이름이 실감 나요."
+   ],
+   "en": {
+    "n": "Evening walker at the stadium",
+    "role": "A local who circles the track at sunset",
+    "lines": [
+     "I live nearby and walk a few laps of this field every evening.",
+     "Look up and you see the Sutonggol hills. Even the air feels different.",
+     "Did you know Hanbat, meaning great field, is Daejeon's old name? Standing on a field this wide, it makes sense."
+    ]
+   }
+  }
  ]
 }
