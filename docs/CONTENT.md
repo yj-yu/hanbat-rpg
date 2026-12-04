@@ -31,3 +31,4 @@
 | 기숙사 동 이름(독수리동, 소나무동, 목련화동, 성실동, 인화동, 창조동) | OpenStreetMap (© OpenStreetMap contributors, ODbL) |
 
 - 동아리: 국립한밭대학교 대학생활 동아리 목록 https://www.hanbat.ac.kr/kor/sub06_0102.do (보드게임 칸은 목록에 없어 기본 천막)
+- 행사: 수통골 문화축제(한수제) 10월 https://dhnews.co.kr/news/view/1065580583109865

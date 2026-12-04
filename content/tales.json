@@ -248,8 +248,10 @@
    },
    "en": {
     "n": "Eagle feather",
-    "d": "A feather from the school bird. Often spotted near Eagle Hall."
-   }
+    "d": "A feather from the school bird. Often spotted near Eagle Hall.",
+    "h": "Outside the dorm named after the king of the sky"
+   },
+   "h": "하늘의 왕 이름을 단 생활관 앞"
   },
   {
    "id": "magnolia",
@@ -261,8 +263,10 @@
    },
    "en": {
     "n": "Magnolia petal",
-    "d": "A petal of the school flower, smelling like April."
-   }
+    "d": "A petal of the school flower, smelling like April.",
+    "h": "Beside the dorm named after a spring flower"
+   },
+   "h": "봄꽃 이름을 단 생활관 곁"
   },
   {
    "id": "pinecone",
@@ -274,8 +278,10 @@
    },
    "en": {
     "n": "Pine cone",
-    "d": "Fallen from the school tree. Solid and round."
-   }
+    "d": "Fallen from the school tree. Solid and round.",
+    "h": "The dorm named after an evergreen tree"
+   },
+   "h": "늘 푸른 나무 이름을 단 생활관"
   },
   {
    "id": "tilt",
@@ -287,8 +293,10 @@
    },
    "en": {
     "n": "Square tilted 15 degrees",
-    "d": "The square in the emblem means Hanbat and leans 15 degrees, the force of moving forward."
-   }
+    "d": "The square in the emblem means Hanbat and leans 15 degrees, the force of moving forward.",
+    "h": "In front of the building where school decisions are made"
+   },
+   "h": "학교 일을 정하는 큰 건물 앞"
   },
   {
    "id": "sign",
@@ -300,8 +308,10 @@
    },
    "en": {
     "n": "N and S sign",
-    "d": "A building letter sign. N is north, S is south. With this you never get lost."
-   }
+    "d": "A building letter sign. N is north, S is south. With this you never get lost.",
+    "h": "The central plaza where water springs up"
+   },
+   "h": "물이 솟는 한가운데 광장"
   },
   {
    "id": "field",
@@ -313,8 +323,10 @@
    },
    "en": {
     "n": "Handful of big field soil",
-    "d": "Hanbat is an old name for Daejeon meaning big field. A handful of soil to remember it by."
-   }
+    "d": "Hanbat is an old name for Daejeon meaning big field. A handful of soil to remember it by.",
+    "h": "A field as wide as a great farm"
+   },
+   "h": "큰 밭처럼 너른 운동장"
   },
   {
    "id": "candle",
@@ -326,8 +338,10 @@
    },
    "en": {
     "n": "Centennial candle",
-    "d": "Started in 1927, the school lights its 100th candle in 2027."
-   }
+    "d": "Started in 1927, the school lights its 100th candle in 2027.",
+    "h": "The building stacked with a century of books"
+   },
+   "h": "백 년치 책이 쌓인 건물"
   },
   {
    "id": "ticket",
@@ -339,8 +353,10 @@
    },
    "en": {
     "n": "Forest concert ticket",
-    "d": "A ticket to a Hansuje forest concert at Sutonggol. It says Saturday, 1:30 pm."
-   }
+    "d": "A ticket to a Hansuje forest concert at Sutonggol. It says Saturday, 1:30 pm.",
+    "h": "The building where band music leaks out"
+   },
+   "h": "밴드 소리가 새어 나오는 건물"
   },
   {
    "id": "star",
@@ -352,8 +368,10 @@
    },
    "en": {
     "n": "Star festival sticker",
-    "d": "A star sticker from the Byeolbat festival held for local kids during Hansuje."
-   }
+    "d": "A star sticker from the Byeolbat festival held for local kids during Hansuje.",
+    "h": "The park where kids collect stars"
+   },
+   "h": "아이들이 별을 모으는 공원"
   },
   {
    "id": "tray",
@@ -365,8 +383,10 @@
    },
    "en": {
     "n": "Dorm meal ticket",
-    "d": "A meal ticket for the dorm cafeteria. Looking forward to today's menu."
-   }
+    "d": "A meal ticket for the dorm cafeteria. Looking forward to today's menu.",
+    "h": "The dining hall where all the dorm folks end up"
+   },
+   "h": "생활관 사람들이 다 모이는 밥집"
   },
   {
    "id": "busstop",
@@ -378,8 +398,10 @@
    },
    "en": {
     "n": "'Hanbat University' stop sign",
-    "d": "The bus stop sign by the main gate. Doze off on the bus and this name still wakes you."
-   }
+    "d": "The bus stop sign by the main gate. Doze off on the bus and this name still wakes you.",
+    "h": "Where the bus stop shares the school's name"
+   },
+   "h": "학교 이름이 정류장 이름인 곳"
   }
  ],
  "folks": [
@@ -407,8 +429,10 @@
      "The school bird is the eagle, the tree is the pine, the flower is the white magnolia, so that's what the dorms are named.",
      "There's also Sincerity, Harmony and Creativity Hall. They took the school motto as is.",
      "I saw a feather lying around. No idea if it's really an eagle's."
-    ]
-   }
+    ],
+    "after": ["Made it to the cafeteria? If you know all the dorm names, you're officially family now.", "Come back in April when the magnolias bloom by Mongnyeonhwa Hall. Everyone stops on the way to first period."]
+   },
+   "after": ["식당까지 다 돌았어? 생활관 이름 다 외웠으면 이제 진짜 우리 식구야.", "4월에 목련화동 앞에 백목련 피면 다시 와. 1교시 가다가 다들 멈춰 서거든."]
   },
   {
    "id": "trayregular",
@@ -458,8 +482,10 @@
      "Spring has Hanbat Hanbam, fall has the Sutonggol Culture Festival. We call it Hansuje for short.",
      "In October there's a forest concert at the outdoor stage in Gyeryongsan National Park.",
      "I dropped a ticket for it. If you find it, come hang out."
-    ]
-   }
+    ],
+    "after": ["Been to the field? At festival time everyone sings the last song together there.", "Come to the Sutonggol forest concert on an October Saturday afternoon. Bass sounds different in the mountains."]
+   },
+   "after": ["운동장까지 갔다 왔어요? 축제 땐 거기서 마지막 곡을 다 같이 불러요.", "10월 토요일 오후엔 수통골 숲속 콘서트에 와요. 산속에서 듣는 베이스는 또 달라요."]
   },
   {
    "id": "centuryalum",
@@ -485,8 +511,10 @@
      "In 1998 the headquarters moved here first. The paperwork beat the students to the new campus.",
      "Did you know the square in the school logo tilts 15 degrees? It's meant to show forward momentum.",
      "Follow the school's moving story from the main gate to here."
-    ]
-   }
+    ],
+    "after": ["Reaching the research cooperation hall means you walked the full hundred years. It came a long way from Hongseong.", "Come to the birthday party in 2027. I'll bring a photo of my old uniform instead of a student ID."]
+   },
+   "after": ["산학연협동관까지 왔으면 100년을 다 걸은 거야. 홍성에서 여기까지 참 멀리도 왔지.", "2027년 생일잔치엔 꼭 와. 그날은 나도 학생증 대신 옛 교복 사진을 들고 올 거야."]
   },
   {
    "id": "fieldneighbor",

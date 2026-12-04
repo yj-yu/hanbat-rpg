@@ -34,6 +34,24 @@
   {"id": "summer", "months": [7, 8], "icon": "☀️", "t": "여름 방학", "en": "Summer break", "hint": "방학에도 불 켜진 실험실 들르기", "hintEn": "Drop by a lab that stays lit through the break", "kind": "lab", "xp": 50, "say": "방학인데 실험실은 학기 중보다 붐벼요. 에어컨 때문인지도 몰라요.", "sayEn": "It's break, yet the labs are busier than during the semester. Might be the air conditioning."},
   {"id": "fall", "months": [9], "icon": "🍂", "t": "2학기 개강", "en": "Fall semester begins", "hint": "학생생활관 식당에서 개강 첫 끼 먹기", "hintEn": "Have your first meal of the semester at the dorm cafeteria", "rx": "학생생활관 식당", "xp": 50, "say": "개강 첫 주엔 식당 줄도 반가워요. 둘째 주부터는 좀 덜하고요.", "sayEn": "In the first week even the cafeteria line feels nice. By week two, less so."},
   {"id": "century", "months": [11], "icon": "🦅", "t": "100주년을 앞둔 늦가을", "en": "Late autumn before the centennial", "hint": "대학본부 앞에서 100년 역사 떠올려 보기", "hintEn": "Stop by University Headquarters and think back over a hundred years", "rx": "대학본부", "xp": 60, "say": "2027년이 개교 100주년이래요. 1927년 홍성에서 시작했다니 이사도 많이 다녔죠.", "sayEn": "2027 marks 100 years since founding. It started in Hongseong in 1927, so it has moved a few times."},
-  {"id": "winter", "months": [12, 1, 2], "icon": "❄️", "t": "겨울 방학", "en": "Winter break", "hint": "학생생활관에 남은 친구 찾아가기", "hintEn": "Visit a friend who stayed in the dorms", "kind": "dorm", "xp": 50, "say": "방학에 생활관에 남은 사람들끼리는 금방 다 아는 얼굴이 돼요.", "sayEn": "Over break, the few people left in the dorms all end up knowing each other."}
- ]
+  {"id": "winter", "months": [12, 1, 2], "icon": "❄️", "t": "겨울 방학", "en": "Winter break", "hint": "학생생활관에 남은 친구 찾아가기", "hintEn": "Visit a friend who stayed in the dorms", "kind": "dorm", "xp": 50, "say": "방학에 생활관에 남은 사람들끼리는 금방 다 아는 얼굴이 돼요.", "sayEn": "Over break, the few people left in the dorms all end up knowing each other."},
+  {"id": "hansuje", "months": [10], "icon": "🎶", "t": "수통골 문화축제 한수제", "en": "Sutonggol Culture Festival (Hansuje)", "hint": "동아리관에서 숲속 콘서트 준비 소리 듣기", "hintEn": "Listen in on forest concert rehearsals at the club building", "rx": "^동아리관$", "xp": 60, "say": "10월엔 토요일마다 수통골 숲속 콘서트가 열려요. 동네 분들이랑 같이 산 아래서 들어요.", "sayEn": "In October there's a forest concert at Sutonggol every Saturday. We listen at the foot of the mountain with the neighbors."}
+ ],
+ "fortune": {
+  "lines": [
+   {"t": "건물 번호 첫 글자만 보고도 길을 찾는다. N이든 S든 헤매지 않는다.", "en": "You find your way from the first letter of the building number alone. N or S, no wandering."},
+   {"t": "정문 앞 '한밭대학교' 정류장에서 버스가 바로 온다.", "en": "The bus pulls up right away at the 'Hanbat National University' stop out front."},
+   {"t": "수통골 쪽 공기가 맑다. 수업 끝나고 산자락을 바라보자.", "en": "The air from Sutonggol is clear today. Look toward the hills after class."},
+   {"t": "15도 기운 네모처럼 오늘은 한 걸음 앞으로 나아간다.", "en": "Like the square tilted 15 degrees, today you take one step forward."},
+   {"t": "독수리동에서 1교시로 날아가도 늦지 않는다.", "en": "Even flying out of Eagle Hall for first period, you're not late."},
+   {"t": "생활관 식당 메뉴가 마음에 쏙 든다.", "en": "The dorm cafeteria menu is exactly what you wanted."}
+  ],
+  "items": [
+   {"i": "🦅", "n": "독수리 깃털", "en": {"n": "Eagle feather"}},
+   {"i": "🤍", "n": "백목련 꽃잎", "en": {"n": "White magnolia petal"}},
+   {"i": "🌲", "n": "소나무 솔방울", "en": {"n": "Pine cone"}},
+   {"i": "🎫", "n": "숲속 콘서트 표", "en": {"n": "Forest concert ticket"}},
+   {"i": "🕯️", "n": "100주년 초", "en": {"n": "Centennial candle"}}
+  ]
+ }
 }
