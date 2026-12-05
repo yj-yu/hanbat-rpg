@@ -235,6 +235,80 @@
     "n": "From Hanbat Hanbam to Hansuje",
     "intro": "The spring festival is called Hanbat Hanbam, and in autumn the Sutonggol Culture Festival, Hansuje for short, happens up the mountain at Sutonggol. Follow festival season around campus."
    }
+  },
+  {
+   "id": "bigfield",
+   "icon": "🌾",
+   "n": "한밭이 대전이 되기까지",
+   "intro": "학교 이름 한밭은 대전의 옛 이름이다. 도시가 읍에서 광역시로 커지는 동안 학교는 거꾸로 옛 이름을 골라 달았다. 이름 하나를 따라 캠퍼스를 걸어 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {
+      "near": "^인문사회관$"
+     },
+     "n": "인문사회관",
+     "t": "'한'은 크다, '밭'은 밭이다. 큰 밭, 곧 넓은 들을 한자로 옮겨 적은 것이 대전(大田)이다. 이 학교 이름은 번역 전 원문인 셈이다.",
+     "en": {
+      "n": "Humanities and Social Sciences Hall",
+      "t": "'Han' means big and 'bat' means field. Write 'big field' in Chinese characters and you get Daejeon. This school carries the original, before translation."
+     }
+    },
+    {
+     "at": {
+      "near": "^디지털도서관$"
+     },
+     "n": "디지털도서관",
+     "t": "대전이라는 이름은 조선 초기 『동국여지승람』에 처음 나온다. 대전천이 유성 동쪽 25리에 있다고 적었다. 500년 전 지도책에도 유성이 기준점이었다.",
+     "en": {
+      "n": "Digital Library",
+      "t": "The name Daejeon first appears in an early Joseon geography, the Dongguk Yeoji Seungnam, which places the Daejeon stream 25 ri east of Yuseong. Even 500 years ago, Yuseong was the landmark."
+     }
+    },
+    {
+     "at": {
+      "near": "^한밭인큐베이터타운$"
+     },
+     "n": "한밭인큐베이터타운",
+     "t": "1931년 대전읍, 1935년 대전부가 되었다. 학교가 홍성에서 대전 삼성동으로 옮겨 온 것도 바로 1935년이다. 도시와 학교가 같은 해에 한 칸씩 올라섰다.",
+     "en": {
+      "n": "Hanbat Incubator Town",
+      "t": "Daejeon became a town in 1931 and a bu, a city-level district, in 1935. That same year the school moved from Hongseong to Samseong-dong in Daejeon. City and school both moved up a step together."
+     }
+    },
+    {
+     "at": {
+      "near": "^창의혁신관$"
+     },
+     "n": "창의혁신관",
+     "t": "도시는 1949년 대전시, 1989년 직할시, 1995년 광역시가 되며 이름이 점점 길어졌다. 학교는 2001년 대전산업대학교를 내려놓고 짧은 옛 이름 한밭을 골랐다.",
+     "en": {
+      "n": "Creative Innovation Hall",
+      "t": "The city's name kept getting longer: Daejeon City in 1949, a directly governed city in 1989, a metropolitan city in 1995. In 2001 the school set down 'Daejeon National University of Technology' and chose the short old name, Hanbat."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "한밭을 한자로 옮긴 이름은?",
+    "o": [
+     "대전",
+     "유성",
+     "회덕"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Which name is 'Hanbat' written in Chinese characters?",
+     "o": [
+      "Daejeon",
+      "Yuseong",
+      "Hoedeok"
+     ]
+    }
+   },
+   "en": {
+    "n": "How the Big Field Became Daejeon",
+    "intro": "Hanbat is the old name of Daejeon. While the city grew from a town into a metropolitan city, the school went the other way and took the old name. Follow one name across campus."
+   }
   }
  ],
  "finds": [
@@ -402,6 +476,21 @@
     "h": "Where the bus stop shares the school's name"
    },
    "h": "학교 이름이 정류장 이름인 곳"
+  },
+  {
+   "id": "oldmap",
+   "icon": "🗺️",
+   "n": "옛 지리책 한 장",
+   "d": "대전천 자리를 '유성 동쪽 25리'로 적은 옛 지리책 쪽을 흉내 낸 복사본. 디지털도서관 근처에 떨어져 있다.",
+   "at": {
+    "near": "^디지털도서관$"
+   },
+   "h": "종이 책보다 화면 책이 많은 도서관 앞",
+   "en": {
+    "n": "A page from an old geography",
+    "d": "A replica page from an old geography book that puts the Daejeon stream '25 ri east of Yuseong'. Dropped near the Digital Library.",
+    "h": "Outside the library with more screens than paper"
+   }
   }
  ],
  "folks": [
@@ -430,9 +519,15 @@
      "There's also Sincerity, Harmony and Creativity Hall. They took the school motto as is.",
      "I saw a feather lying around. No idea if it's really an eagle's."
     ],
-    "after": ["Made it to the cafeteria? If you know all the dorm names, you're officially family now.", "Come back in April when the magnolias bloom by Mongnyeonhwa Hall. Everyone stops on the way to first period."]
+    "after": [
+     "Made it to the cafeteria? If you know all the dorm names, you're officially family now.",
+     "Come back in April when the magnolias bloom by Mongnyeonhwa Hall. Everyone stops on the way to first period."
+    ]
    },
-   "after": ["식당까지 다 돌았어? 생활관 이름 다 외웠으면 이제 진짜 우리 식구야.", "4월에 목련화동 앞에 백목련 피면 다시 와. 1교시 가다가 다들 멈춰 서거든."]
+   "after": [
+    "식당까지 다 돌았어? 생활관 이름 다 외웠으면 이제 진짜 우리 식구야.",
+    "4월에 목련화동 앞에 백목련 피면 다시 와. 1교시 가다가 다들 멈춰 서거든."
+   ]
   },
   {
    "id": "trayregular",
@@ -483,9 +578,15 @@
      "In October there's a forest concert at the outdoor stage in Gyeryongsan National Park.",
      "I dropped a ticket for it. If you find it, come hang out."
     ],
-    "after": ["Been to the field? At festival time everyone sings the last song together there.", "Come to the Sutonggol forest concert on an October Saturday afternoon. Bass sounds different in the mountains."]
+    "after": [
+     "Been to the field? At festival time everyone sings the last song together there.",
+     "Come to the Sutonggol forest concert on an October Saturday afternoon. Bass sounds different in the mountains."
+    ]
    },
-   "after": ["운동장까지 갔다 왔어요? 축제 땐 거기서 마지막 곡을 다 같이 불러요.", "10월 토요일 오후엔 수통골 숲속 콘서트에 와요. 산속에서 듣는 베이스는 또 달라요."]
+   "after": [
+    "운동장까지 갔다 왔어요? 축제 땐 거기서 마지막 곡을 다 같이 불러요.",
+    "10월 토요일 오후엔 수통골 숲속 콘서트에 와요. 산속에서 듣는 베이스는 또 달라요."
+   ]
   },
   {
    "id": "centuryalum",
@@ -512,9 +613,15 @@
      "Did you know the square in the school logo tilts 15 degrees? It's meant to show forward momentum.",
      "Follow the school's moving story from the main gate to here."
     ],
-    "after": ["Reaching the research cooperation hall means you walked the full hundred years. It came a long way from Hongseong.", "Come to the birthday party in 2027. I'll bring a photo of my old uniform instead of a student ID."]
+    "after": [
+     "Reaching the research cooperation hall means you walked the full hundred years. It came a long way from Hongseong.",
+     "Come to the birthday party in 2027. I'll bring a photo of my old uniform instead of a student ID."
+    ]
    },
-   "after": ["산학연협동관까지 왔으면 100년을 다 걸은 거야. 홍성에서 여기까지 참 멀리도 왔지.", "2027년 생일잔치엔 꼭 와. 그날은 나도 학생증 대신 옛 교복 사진을 들고 올 거야."]
+   "after": [
+    "산학연협동관까지 왔으면 100년을 다 걸은 거야. 홍성에서 여기까지 참 멀리도 왔지.",
+    "2027년 생일잔치엔 꼭 와. 그날은 나도 학생증 대신 옛 교복 사진을 들고 올 거야."
+   ]
   },
   {
    "id": "fieldneighbor",
@@ -540,14 +647,84 @@
      "Did you know Hanbat, meaning great field, is Daejeon's old name? Standing on a field this wide, it makes sense."
     ]
    }
+  },
+  {
+   "id": "placename",
+   "icon": "📜",
+   "n": "지명 답사 동아리 학생",
+   "role": "동네 이름 뜻을 캐러 다니는 3학년",
+   "at": {
+    "near": "^인문사회관$"
+   },
+   "trail": "bigfield",
+   "find": "oldmap",
+   "lines": [
+    "우리 학교 이름이 도시 옛 이름이라는 거, 신입생 절반은 모르더라.",
+    "한밭은 큰 밭이야. 대전은 그걸 한자로 적은 거고.",
+    "디지털도서관 쪽에 옛 지리책 복사본 한 장 흘렸어. 보이면 좀 주워 줘.",
+    "도시는 이름이 길어지는데 학교는 짧아졌어. 재밌지 않아?"
+   ],
+   "after": [
+    "다 돌았어? 이제 누가 학교 이름 뜻 물으면 네가 답사 안내해.",
+    "다음 답사는 유성이야. 온천 이름이 어디서 왔는지 아직 못 캤거든."
+   ],
+   "en": {
+    "n": "Place-name club student",
+    "role": "A junior who digs into what neighborhood names mean",
+    "lines": [
+     "Half the freshmen don't know our school's name is the city's old name.",
+     "Hanbat means big field. Daejeon is just that, written in Chinese characters.",
+     "I dropped a copy of an old geography page near the Digital Library. Grab it if you see it.",
+     "The city's name keeps getting longer while the school's got shorter. Funny, right?"
+    ],
+    "after": [
+     "Done the walk? Next time someone asks what the school name means, you lead the tour.",
+     "Next field trip is Yuseong. I still haven't figured out where the hot spring name came from."
+    ]
+   }
   }
  ],
  "clubs": [
-  {"n": "밴드 동아리 블랙스톤", "d": "공연분과 밴드. 합주실 문이 열릴 때마다 베이스 소리가 복도까지 새어 나온다.", "en": {"n": "Blackstone band club", "d": "A band from the performance division. Every time the practice room door opens, the bass line leaks into the hallway."}},
-  {"n": "농구 동아리 피노키오", "d": "체육분과 농구 동아리. 수업이 끝나면 코트에서 3대3 한 판이 먼저다.", "en": {"n": "Pinocchio basketball club", "d": "The sports division's basketball club. After class, a quick game of three on three comes first."}},
-  {"n": "사진 동아리 찰나", "d": "이름처럼 한순간을 잡는다. 출사 날엔 셔터 소리가 박자처럼 이어진다.", "en": {"n": "Chalna photography club", "d": "True to its name, which means a split second, it chases single moments. On photo walks the shutters click like a beat."}},
+  {
+   "n": "밴드 동아리 블랙스톤",
+   "d": "공연분과 밴드. 합주실 문이 열릴 때마다 베이스 소리가 복도까지 새어 나온다.",
+   "en": {
+    "n": "Blackstone band club",
+    "d": "A band from the performance division. Every time the practice room door opens, the bass line leaks into the hallway."
+   }
+  },
+  {
+   "n": "농구 동아리 피노키오",
+   "d": "체육분과 농구 동아리. 수업이 끝나면 코트에서 3대3 한 판이 먼저다.",
+   "en": {
+    "n": "Pinocchio basketball club",
+    "d": "The sports division's basketball club. After class, a quick game of three on three comes first."
+   }
+  },
+  {
+   "n": "사진 동아리 찰나",
+   "d": "이름처럼 한순간을 잡는다. 출사 날엔 셔터 소리가 박자처럼 이어진다.",
+   "en": {
+    "n": "Chalna photography club",
+    "d": "True to its name, which means a split second, it chases single moments. On photo walks the shutters click like a beat."
+   }
+  },
   null,
-  {"n": "드론 동아리 MasterDrone", "d": "직접 조립한 드론을 운동장 위로 띄운다. 프로펠러 하나는 늘 예비로 챙긴다.", "en": {"n": "MasterDrone drone club", "d": "Members fly drones they built themselves over the field. A spare propeller always comes along."}},
-  {"n": "요리 동아리 묘미", "d": "자취생도 따라 할 수 있는 한 끼를 같이 만든다. 오늘 천막에는 시식용 접시가 놓였다.", "en": {"n": "Myomi cooking club", "d": "They cook meals simple enough for anyone living alone. Today the tent has a tasting plate out."}}
+  {
+   "n": "드론 동아리 MasterDrone",
+   "d": "직접 조립한 드론을 운동장 위로 띄운다. 프로펠러 하나는 늘 예비로 챙긴다.",
+   "en": {
+    "n": "MasterDrone drone club",
+    "d": "Members fly drones they built themselves over the field. A spare propeller always comes along."
+   }
+  },
+  {
+   "n": "요리 동아리 묘미",
+   "d": "자취생도 따라 할 수 있는 한 끼를 같이 만든다. 오늘 천막에는 시식용 접시가 놓였다.",
+   "en": {
+    "n": "Myomi cooking club",
+    "d": "They cook meals simple enough for anyone living alone. Today the tent has a tasting plate out."
+   }
+  }
  ]
 }
