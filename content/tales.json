@@ -309,6 +309,81 @@
     "n": "How the Big Field Became Daejeon",
     "intro": "Hanbat is the old name of Daejeon. While the city grew from a town into a metropolitan city, the school went the other way and took the old name. Follow one name across campus."
    }
+  },
+  {
+   "id": "dragonhill",
+   "icon": "🐉",
+   "n": "닭 볏 용 산 아래",
+   "intro": "캠퍼스 서쪽으로 고개를 들면 바위 능선이 보인다. 계룡산 국립공원이다. 강의실에서 국립공원 입구까지, 이름 속 닭과 용을 찾으며 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "near": "^국제교류관$"
+     },
+     "n": "국제교류관",
+     "t": "계룡산의 계는 닭, 룡은 용이다. 가장 높은 천황봉에서 북쪽으로 이어지는 관음봉, 연천봉, 삼불봉 능선이 용 같기도 하고 닭 볏 같기도 해서 붙은 이름이다.",
+     "en": {
+      "n": "International Exchange Hall",
+      "t": "In Gyeryongsan, 'gye' means rooster and 'ryong' means dragon. The ridge running north from the top peak, Cheonhwangbong, past Gwaneumbong, Yeoncheonbong and Sambulbong looks like a dragon, or maybe a rooster's comb, and the mountain got its name from that."
+     }
+    },
+    {
+     "at": {
+      "near": "^기계관$"
+     },
+     "n": "기계관",
+     "t": "계룡산은 1968년 12월 31일 국립공원이 되었다. 우리나라에서 가장 먼저 지정된 국립공원 가운데 하나다. 넓이는 65㎢쯤, 가장 높은 곳은 845m다.",
+     "en": {
+      "n": "Mechanical Engineering Hall",
+      "t": "Gyeryongsan became a national park on December 31, 1968, one of the first in Korea. It covers about 65 square kilometers and its highest point is 845 m."
+     }
+    },
+    {
+     "at": {
+      "poi": "^수통골입구$"
+     },
+     "n": "수통골 입구",
+     "t": "공원은 대전 유성구와 공주, 논산, 계룡시에 걸쳐 있다. 가장 넓은 몫은 공주에 있고 대전에 걸친 쪽이 이 수통골 지구다. 주소로는 학교와 같은 덕명동이다.",
+     "en": {
+      "n": "Sutonggol Entrance",
+      "t": "The park spreads across Yuseong in Daejeon and the cities of Gongju, Nonsan and Gyeryong. Gongju holds the largest share. The Daejeon side is this Sutonggol area, which by address is in Deokmyeong-dong, the same neighborhood as the school."
+     }
+    },
+    {
+     "at": {
+      "poi": "^수통골기점지$",
+      "area": "^수통골차고지$"
+     },
+     "n": "수통골 버스 종점",
+     "t": "여기서 수통폭포까지 걸어서 20분쯤, 빈계산 꼭대기까지 한 시간쯤, 도덕봉까지는 한 시간 10분쯤 걸린다고 한다. 수업이 두 시간 비면 폭포는 다녀올 수 있다.",
+     "en": {
+      "n": "Sutonggol Bus Terminus",
+      "t": "From here it is said to be about 20 minutes on foot to Sutong Falls, about an hour to the top of Bingyesan, and about an hour and ten minutes to Dodeokbong. With a two hour gap between classes, the falls are within reach."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "계룡산이라는 이름은 능선이 무엇처럼 보여서 붙었을까요?",
+    "o": [
+     "용과 닭 볏",
+     "호랑이 꼬리",
+     "거북 등"
+    ],
+    "a": 0,
+    "en": {
+     "q": "Gyeryongsan got its name because its ridge looks like what?",
+     "o": [
+      "A dragon and a rooster's comb",
+      "A tiger's tail",
+      "A turtle's back"
+     ]
+    }
+   },
+   "en": {
+    "n": "Under the Rooster Dragon Mountain",
+    "intro": "Look west from campus and you see a rocky ridge. That is Gyeryongsan National Park. Walk from the classroom to the park entrance and look for the rooster and the dragon in its name."
+   }
   }
  ],
  "finds": [
