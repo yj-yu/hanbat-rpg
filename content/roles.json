@@ -236,6 +236,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "fair_prototype",
+   "icon": "🤖",
+   "n": "수통골 보행 로봇 전시팀",
+   "d": "산학협력 Fair에서 영감을 얻은 창작 이야기. 보행 안내 로봇의 모의 전시를 준비한다.",
+   "color": "#176b72",
+   "xp": 180,
+   "en": {
+    "n": "Sutonggol Guide Robot Team",
+    "d": "A fictional story inspired by the industry-academia fair. Prepare a simulated exhibit for a pedestrian guide robot."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 보행 안내 과제 받기",
+     "say": "팀원이 접은 지도를 건넨다. 오늘의 목표는 처음 온 방문객도 길을 찾게 돕는 로봇이다.",
+     "en": {
+      "t": "Receive the wayfinding brief at the main gate",
+      "say": "A teammate hands you a folded map. Your goal is a robot that helps first-time visitors find their way."
+     }
+    },
+    {
+     "b": "디지털도서관",
+     "t": "디지털도서관에서 자료 검토(E)",
+     "say": "모의 안내 화면의 글자 크기를 키운다. 빠른 길보다 누구나 이해할 수 있는 길이 먼저다.",
+     "en": {
+      "t": "Review research at the Digital Library (E)",
+      "say": "You enlarge the text on the mock guidance screen. A route everyone can understand comes before a fast one."
+     }
+    },
+    {
+     "b": "기계관",
+     "t": "기계관에서 모의 시제품 점검(E)",
+     "say": "종이 모형과 시뮬레이터로 회전 반경을 확인한다. 사람이 지나가면 멈추도록 설계했다.",
+     "en": {
+      "t": "Check the mock prototype at Mechanical Engineering Hall (E)",
+      "say": "A paper model and simulator help you check the turning radius. The design stops when a pedestrian passes."
+     }
+    },
+    {
+     "spot": "park",
+     "t": "학생회관 앞마당에서 안내 동선 확인",
+     "say": "가상의 방문객이 설명을 듣고 방향을 맞힌다. 팀은 복잡한 화살표를 하나 지운다.",
+     "en": {
+      "t": "Check the guidance route in the Student Center yard",
+      "say": "A fictional visitor follows the directions correctly. The team removes one confusing arrow."
+     }
+    },
+    {
+     "b": "체육관",
+     "t": "체육관에서 모의 전시 발표(E)",
+     "say": "발표를 끝내자 팀원이 박수친다. 시제품보다 먼저 배운 건 길을 걷는 사람의 입장이었다.",
+     "en": {
+      "t": "Present the simulated exhibit at the gym (E)",
+      "say": "Your teammate applauds as the presentation ends. Before building a prototype, you learned to see the route from a pedestrian's perspective."
+     }
+    }
+   ]
   }
  ]
 }

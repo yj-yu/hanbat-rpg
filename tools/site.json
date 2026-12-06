@@ -1,5 +1,5 @@
 {
-  "ref_prefix": "^\\s*([A-Z]\\d+(?:-\\d+)?)\\s+",
+ "ref_prefix": "^\\s*([A-Z]\\d+(?:-\\d+)?)\\s+",
  "school": "국립한밭대학교",
  "school_en": "Hanbat National University",
  "name": "국립한밭대학교 덕명캠퍼스",
@@ -135,7 +135,8 @@
    "en": "Sonamu (Pine) Hall"
   },
   "목련화동": {
-   "en": "Mongnyeonhwa (Magnolia) Hall"
+   "en": "Mongnyeonhwa (Magnolia) Hall",
+   "fl": 10
   },
   "인화동": {
    "en": "Inhwa Hall"
